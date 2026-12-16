@@ -29,7 +29,7 @@ const Overlay = ({ likeSong, idAlbum }) => {
                 </OverlayPlayButton>
             </OverlayLink>
             <div className="bottom_btns">
-                <OverlaySmallButton className="small_btn" id="like" onClick={likeSong}>
+                <OverlaySmallButton className="small_btn" id="like" aria-label="Agregar a la biblioteca" onClick={likeSong}>
                     <svg
                         xmlns="http://www.w3.org/2000/svg"
                         width="15"

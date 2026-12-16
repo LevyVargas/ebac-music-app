@@ -18,7 +18,7 @@ const Footer = () => {
             <FooterInfo>
                 <FooterTitle>Thanks for listening. Now join in.</FooterTitle>
                 <FooterText>Save tracks, follow artists and build playlists. All for free.</FooterText>
-                <FooterButton primary>Create account</FooterButton>
+                <FooterButton primary="true">Create account</FooterButton>
                 <FooterSingIn>
                     <FooterSingInAsk>Already have an account?</FooterSingInAsk>
                     <FooterSingInText>Sign in</FooterSingInText>

@@ -2,15 +2,12 @@ import React from "react";
 import { Carousel } from "bootstrap";
 import Logo from "../../assets/img/logo.png";
 import Title from "../../assets/img/title.png";
-import { Link } from "react-router-dom";
 import { HeaderCarousel, HeaderCarouselImg, HeaderLink, HeaderStyle, HeaderTitle } from "./styles";
 
 const Header = ({ name }) => {
     return (
         <HeaderStyle>
             <HeaderLink to="/">
-                {/* <img src={Logo} alt="Cloud" />
-                <img src={Title} alt="SoundCloud" /> */}
                 <HeaderTitle>{name}</HeaderTitle>
             </HeaderLink>
             <div className="d-flex justify-content-center mt-4 mb-4 position-relative overflow-hidden">
