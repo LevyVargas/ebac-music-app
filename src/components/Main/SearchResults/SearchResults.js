@@ -10,26 +10,29 @@ const SearchResults = () => {
 
     return (
         <SearchResultsStyle>
-            {/* <h3>Search Results</h3> */}
             <SearchResultsContent>
-                {songs.map((album) => (
-                    <div key={album.idAlbum}>
-                        <Song
-                            key={album.idAlbum}
-                            idAlbum={album.idAlbum}
-                            strAlbum={album.strAlbum}
-                            strArtist={album.strArtist}
-                            strAlbumThumb={album.strAlbumThumb}
-                            likeSong={() => dispatch(addSong({
-                                ...album,
-                                id: album.idAlbum,
-                                title: album.strAlbum,
-                                artist: album.strArtist,
-                                album: album.strAlbum
-                            }))}
-                        />
-                    </div>
-                ))}
+                {songs.length === 0 ? (
+                    <p>No hay canciones en tu biblioteca</p>
+                ) : (
+                    songs.map((album) => (
+                        <div key={album.idAlbum}>
+                            <Song
+                                key={album.idAlbum}
+                                idAlbum={album.idAlbum}
+                                strAlbum={album.strAlbum}
+                                strArtist={album.strArtist}
+                                strAlbumThumb={album.strAlbumThumb}
+                                likeSong={() => dispatch(addSong({
+                                    ...album,
+                                    id: album.idAlbum,
+                                    title: album.strAlbum,
+                                    artist: album.strArtist,
+                                    album: album.strAlbum
+                                }))}
+                            />
+                        </div>
+                    ))
+                )}
             </SearchResultsContent>
         </SearchResultsStyle>
     );

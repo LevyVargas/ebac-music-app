@@ -2,7 +2,10 @@ import { createSlice, createAsyncThunk } from "@reduxjs/toolkit";
 import axios from "axios";
 
 export const fetchSongs = createAsyncThunk("search/fetchSongs", async (searchTerm) => {
-    const response = await axios.get(`https://www.theaudiodb.com/api/v1/json/2/searchalbum.php?s=${searchTerm}`);
+    const response = await axios.get(
+        `https://www.theaudiodb.com/api/v1/json/123/searchalbum.php?s=${encodeURIComponent(searchTerm)}`
+    );
+
     return response.data.album || [];
 });
 

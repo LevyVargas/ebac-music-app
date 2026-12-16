@@ -53,7 +53,7 @@ describe('isDivisible', () => {
     it('Try with non-divisible numbers.', () => {
         expect(isDivisible(10, 3)).toBe(false);
     });
-    it('Try with a divisor of 0 (it should return an error message)', () => {
+    it('Try with a divisor of 0', () => {
         expect(isDivisible(10, 0)).toBe('Divisor cannot be zero.');
     });
     it('Try with negative numbers as input.', () => {

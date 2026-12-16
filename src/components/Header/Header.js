@@ -8,8 +8,6 @@ const Header = ({ name }) => {
     return (
         <HeaderStyle>
             <HeaderLink to="/">
-                {/* <img src={Logo} alt="Cloud" />
-                <img src={Title} alt="SoundCloud" /> */}
                 <HeaderTitle>{name}</HeaderTitle>
             </HeaderLink>
             <div className="d-flex justify-content-center mt-4 mb-4 position-relative overflow-hidden">

@@ -35,7 +35,7 @@ const Main = ({ songs, onAdd, onSearch }) => {
                             value={inputValue}
                             onChange={(e) => setInputValue(e.target.value)}
                         />
-                        <MainSearchButton type="submit">
+                        <MainSearchButton type="submit" aria-label="Buscar">
                             <MainSearchIcon>
                                 <svg
                                     viewBox="0 0 24 24"

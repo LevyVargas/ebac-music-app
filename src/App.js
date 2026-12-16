@@ -35,9 +35,9 @@ function App() {
         }
     };
 
-    useEffect(() => {
-        console.log("Song added to library:", library);
-    }, [library]);
+    // useEffect(() => {
+    //     console.log("Song added to library:", library);
+    // }, [library]);
 
     useEffect(() => {
         dispatch(fetchSongs(search));
